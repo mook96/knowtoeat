@@ -1,0 +1,20 @@
+.wrangler/
+node_modules/
+.dev.vars
+
+# Written by scripts/4-pages.mjs, and rebuilt on every deploy
+site/restaurant/
+site/supplier/
+site/neighborhood/
+site/restaurants.html
+site/suppliers.html
+site/how-we-check.html
+site/why-sysco.html
+site/sitemap.xml
+site/robots.txt
+.claude/settings.local.json
+
+# Kept off GitHub: raw restaurant scans, the list they start from, and the review list. Back these up elsewhere
+data/scan*.jsonl
+data/osm-nyc.json
+data/reviewed.json

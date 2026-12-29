@@ -1,0 +1,22 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/serve.mjs"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "full",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev:full"
+      ],
+      "port": 8787
+    }
+  ]
+}

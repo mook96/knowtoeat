@@ -1,0 +1,6 @@
+{
+  "name": "knowtoeat-www",
+  "main": "worker/www.mjs",
+  "compatibility_date": "2026-12-01",
+  "routes": [{ "pattern": "www.knowtoeat.com", "custom_domain": true }]
+}

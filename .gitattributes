@@ -1,0 +1,6 @@
+# The build scripts expect plain LF line endings
+* text=auto eol=lf
+*.bin binary
+*.webp binary
+*.png binary
+*.jpg binary

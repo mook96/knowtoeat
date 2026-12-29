@@ -1,0 +1,11 @@
+{
+  "name": "knowtoeat",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site/", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "404-page" },
+  "d1_databases": [{ "binding": "DB", "database_name": "knowtoeat", "database_id": "0ada55fc-a940-4638-af76-8a8386486bc1", "migrations_dir": "migrations" }],
+  // Alerts go to the address saved in the ALERT_TO secret
+  "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["submissions@alerts.knowtoeat.com"] }],
+  "routes": [{ "pattern": "knowtoeat.com", "custom_domain": true }],
+  "observability": { "enabled": true }
+}

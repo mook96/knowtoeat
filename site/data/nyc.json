@@ -1,0 +1,1651 @@
+{
+ "city": "New York City",
+ "cityDataDate": "2026-12-28",
+ "places": [
+  {
+   "id": "50183082",
+   "name": "Arthur",
+   "cuisine": "French bistro",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "addr": "132 Franklin Street",
+   "zip": "11222",
+   "lat": 40.729414,
+   "lon": -73.957508,
+   "phone": "5182903955",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Luna Family Farms"
+    },
+    {
+     "n": "Norwich Meadows"
+    },
+    {
+     "n": "Heermance Farm"
+    },
+    {
+     "n": "Highland Hollow Farms",
+     "what": "meat"
+    },
+    {
+     "n": "Dayboat Fresh Seafood",
+     "what": "seafood"
+    },
+    {
+     "n": "La Pera Bros.",
+     "what": "produce"
+    },
+    {
+     "n": "Wild Hive"
+    },
+    {
+     "n": "Le Roux Trading"
+    },
+    {
+     "n": "Chef's Collective"
+    }
+   ],
+   "summary": "",
+   "src": "https://www.eatwitharthur.com/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41683337",
+   "name": "Avlee",
+   "cuisine": "Greek",
+   "boro": "Brooklyn",
+   "hood": "Carroll Gardens",
+   "addr": "349 Smith Street",
+   "zip": "11231",
+   "lat": 40.680002,
+   "lon": -73.995007,
+   "phone": "7188555125",
+   "grade": "B",
+   "gradeDate": "2025-02-13",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Objects to a handful of companies supplying most of the country's food, and says it tries to buy from local farmers.",
+   "src": "https://avleegreekkitchen.com/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50141869",
+   "name": "Belli Osteria",
+   "cuisine": "Italian",
+   "boro": "Brooklyn",
+   "hood": "Clinton Hill",
+   "addr": "860 Fulton Street",
+   "zip": "11238",
+   "lat": 40.683434,
+   "lon": -73.966739,
+   "phone": "3477991230",
+   "grade": "A",
+   "gradeDate": "2026-03-14",
+   "tier": "local",
+   "suppliers": [
+    {
+     "n": "Sprout Creek Farms",
+     "what": "cheese"
+    }
+   ],
+   "summary": "Says it buys local and organic when it can, and names one New York cheesemaker.",
+   "src": "https://www.bellibrooklyn.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50034379",
+   "name": "BLACKBARN",
+   "cuisine": "New American",
+   "boro": "Manhattan",
+   "hood": "NoMad",
+   "addr": "19 East 26 Street",
+   "zip": "10010",
+   "lat": 40.743043,
+   "lon": -73.987228,
+   "phone": "2122655959",
+   "grade": "A",
+   "gradeDate": "2025-09-03",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Alderfer Farm",
+     "what": "meat"
+    },
+    {
+     "n": "D'Artagnan",
+     "what": "chicken"
+    },
+    {
+     "n": "Hudson Valley Foie Gras",
+     "what": "duck"
+    },
+    {
+     "n": "Campo Rosso",
+     "what": "produce"
+    },
+    {
+     "n": "Irwin Farm",
+     "what": "produce"
+    },
+    {
+     "n": "Madura Farm",
+     "what": "produce"
+    },
+    {
+     "n": "Eckerton Hill Farm",
+     "what": "produce"
+    },
+    {
+     "n": "Lucky Dog Organic",
+     "what": "produce"
+    },
+    {
+     "n": "Jasper Hill Farm",
+     "what": "cheese"
+    },
+    {
+     "n": "Consider Bardwell Farm",
+     "what": "cheese"
+    },
+    {
+     "n": "Landmark Creamery",
+     "what": "cheese"
+    },
+    {
+     "n": "W & T Seafood",
+     "what": "seafood"
+    }
+   ],
+   "summary": "",
+   "src": "https://www.blackbarnrestaurant.com/sustainability",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "x-brooklyn-granary-mill-11231",
+   "name": "Brooklyn Granary & Mill",
+   "cuisine": "Bakery",
+   "boro": "Brooklyn",
+   "hood": "Gowanus",
+   "addr": "240 Huntington Street",
+   "zip": "11231",
+   "lat": 40.67487,
+   "lon": -73.99665,
+   "phone": "",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Aurora Mills & Farm",
+     "what": "oats, wheat"
+    },
+    {
+     "n": "Cold Brook Farm",
+     "what": "wheat, rye, oats"
+    },
+    {
+     "n": "Gianforte Farm",
+     "what": "wheat, corn, oats"
+    },
+    {
+     "n": "Migrash Farm",
+     "what": "wheat, rye, spelt"
+    },
+    {
+     "n": "Driftaway Coffee",
+     "what": "coffee"
+    }
+   ],
+   "summary": "A bakery that mills its own flour, and lists the farms its grain comes from.",
+   "src": "https://brooklyngranaryandmill.com/pages/farms",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50007352",
+   "name": "Chambers",
+   "cuisine": "New American",
+   "boro": "Manhattan",
+   "hood": "Tribeca",
+   "addr": "94 Chambers Street",
+   "zip": "10007",
+   "lat": 40.714641,
+   "lon": -74.007362,
+   "phone": "2125803572",
+   "grade": "A",
+   "gradeDate": "2026-08-06",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its seasonal menu is built on direct relationships with local farms and purveyors.",
+   "src": "https://www.chambers.nyc/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50145117",
+   "name": "Corima",
+   "cuisine": "Mexican",
+   "boro": "Manhattan",
+   "hood": "Lower East Side",
+   "addr": "3 Allen Street",
+   "zip": "10002",
+   "lat": 40.714712,
+   "lon": -73.992681,
+   "phone": "9154080578",
+   "grade": "A",
+   "gradeDate": "2025-11-06",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says the menu follows what's fresh at the farmers market.",
+   "src": "https://www.corimanyc.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50174837",
+   "name": "Cove",
+   "cuisine": "New American",
+   "boro": "Manhattan",
+   "hood": "Hudson Square",
+   "addr": "285 West Houston Street",
+   "zip": "10014",
+   "lat": 40.728804,
+   "lon": -74.007595,
+   "phone": "3108019538",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its menu showcases peak-season produce from local farms.",
+   "src": "https://www.flynnmcgarry.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41671961",
+   "name": "Crave Fishbar",
+   "cuisine": "Seafood",
+   "boro": "Manhattan",
+   "hood": "Midtown East",
+   "addr": "945 2 Avenue",
+   "zip": "10022",
+   "lat": 40.755018,
+   "lon": -73.968428,
+   "phone": "6468959585",
+   "grade": "C",
+   "gradeDate": "2026-05-29",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it serves only seafood rated a best choice or good alternative by Seafood Watch. That covers how fish is caught, not who delivers it.",
+   "src": "https://cravefishbar.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50041322",
+   "name": "Crave Fishbar",
+   "cuisine": "Seafood",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "addr": "428 Amsterdam Avenue",
+   "zip": "10024",
+   "lat": 40.784169,
+   "lon": -73.977586,
+   "phone": "6464942750",
+   "grade": "A",
+   "gradeDate": "2026-02-05",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it serves only seafood rated a best choice or good alternative by Seafood Watch. That covers how fish is caught, not who delivers it.",
+   "src": "https://cravefishbar.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "x-dickson-s-farmstand-10011",
+   "name": "Dickson's Farmstand",
+   "cuisine": "Butcher shop",
+   "boro": "Manhattan",
+   "hood": "Chelsea",
+   "addr": "75 9th Avenue (Chelsea Market)",
+   "zip": "10011",
+   "lat": 40.742563,
+   "lon": -74.006051,
+   "phone": "",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Finger Lakes Farms / Grassland Farms",
+     "what": "chicken, rabbit, eggs"
+    },
+    {
+     "n": "Snowdance Farm",
+     "what": "heritage chicken"
+    },
+    {
+     "n": "Pineland Farms",
+     "what": "some beef cuts"
+    },
+    {
+     "n": "La Belle Farms",
+     "what": "duck"
+    }
+   ],
+   "summary": "Butcher shop inside Chelsea Market.",
+   "src": "https://www.dicksonsfarmstand.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "40675892",
+   "name": "Diner",
+   "cuisine": "New American",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "addr": "85 Broadway",
+   "zip": "11249",
+   "lat": 40.710511,
+   "lon": -73.965737,
+   "phone": "7184863077",
+   "grade": "A",
+   "gradeDate": "2026-12-11",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Early Girl Farm"
+    },
+    {
+     "n": "H.O.G. Farm"
+    },
+    {
+     "n": "Lancaster Farm Fresh Co-Op"
+    },
+    {
+     "n": "FingerLakes Farms"
+    },
+    {
+     "n": "Project Eats"
+    },
+    {
+     "n": "Lucky Dog Farm"
+    },
+    {
+     "n": "Cowbella"
+    },
+    {
+     "n": "Marlow & Daughters"
+    },
+    {
+     "n": "Snowdance Farm",
+     "what": "chicken"
+    },
+    {
+     "n": "Heritage Foods"
+    },
+    {
+     "n": "Greenpoint Fish & Lobster Co."
+    }
+   ],
+   "summary": "",
+   "src": "https://www.dinernyc.com/know-your-farmers/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41626762",
+   "name": "Eleven Madison Park",
+   "cuisine": "Fine dining",
+   "boro": "Manhattan",
+   "hood": "Flatiron",
+   "addr": "11 Madison Avenue",
+   "zip": "10010",
+   "lat": 40.74161,
+   "lon": -73.987449,
+   "phone": "2128890905",
+   "grade": "A",
+   "gradeDate": "2024-05-22",
+   "tier": "local",
+   "suppliers": [
+    {
+     "n": "Magic Farms",
+     "what": "vegetables"
+    }
+   ],
+   "summary": "A partner farm in Hoosick Falls, NY grows produce only for this restaurant. No other suppliers are named.",
+   "src": "https://www.elevenmadisonpark.com/magic-farms",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "x-foster-sundry-11237",
+   "name": "Foster Sundry",
+   "cuisine": "Butcher and sandwiches",
+   "boro": "Brooklyn",
+   "hood": "Bushwick",
+   "addr": "215 Knickerbocker Avenue",
+   "zip": "11237",
+   "lat": 40.703503,
+   "lon": -73.926082,
+   "phone": "",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "A whole-animal butcher with a cafe. Says all its animals come from farmers in the mid-Atlantic and Northeast.",
+   "src": "https://fostersundry.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41308270",
+   "name": "Friedman's",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Chelsea",
+   "addr": "75 9 Avenue",
+   "zip": "10011",
+   "lat": 40.741869,
+   "lon": -74.004713,
+   "phone": "2129297100",
+   "grade": "A",
+   "gradeDate": "2025-12-23",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it talks regularly with its farmers and serves antibiotic-free meat and local vegetables.",
+   "src": "https://www.friedmansrestaurant.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41621807",
+   "name": "Friedman's",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Battery Park City",
+   "addr": "102 North End Avenue",
+   "zip": "10282",
+   "lat": 40.714805,
+   "lon": -74.016153,
+   "phone": "2127861300",
+   "grade": "A",
+   "gradeDate": "2026-04-17",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it talks regularly with its farmers and serves antibiotic-free meat and local vegetables.",
+   "src": "https://www.friedmansrestaurant.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50018800",
+   "name": "Friedman's",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Hudson Yards",
+   "addr": "450 10 Avenue",
+   "zip": "10018",
+   "lat": 40.755288,
+   "lon": -73.998618,
+   "phone": "2122681100",
+   "grade": "A",
+   "gradeDate": "2025-12-08",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it talks regularly with its farmers and serves antibiotic-free meat and local vegetables.",
+   "src": "https://www.friedmansrestaurant.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50071839",
+   "name": "Friedman's",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Times Square",
+   "addr": "228 West 47 Street",
+   "zip": "10036",
+   "lat": 40.75972,
+   "lon": -73.985886,
+   "phone": "6468761232",
+   "grade": "A",
+   "gradeDate": "2026-08-11",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it talks regularly with its farmers and serves antibiotic-free meat and local vegetables.",
+   "src": "https://www.friedmansrestaurant.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50107564",
+   "name": "Friedman's",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Lincoln Square",
+   "addr": "35 West End Avenue",
+   "zip": "10023",
+   "lat": 40.773022,
+   "lon": -73.989432,
+   "phone": "2127670285",
+   "grade": "A",
+   "gradeDate": "2025-12-03",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it talks regularly with its farmers and serves antibiotic-free meat and local vegetables.",
+   "src": "https://www.friedmansrestaurant.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50112384",
+   "name": "Friedman's",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "addr": "50 West 72 Street",
+   "zip": "10023",
+   "lat": 40.777044,
+   "lon": -73.977961,
+   "phone": "2129320600",
+   "grade": "A",
+   "gradeDate": "2025-12-23",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it talks regularly with its farmers and serves antibiotic-free meat and local vegetables.",
+   "src": "https://www.friedmansrestaurant.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50152070",
+   "name": "Friedman's",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Midtown South",
+   "addr": "138 West 31 Street",
+   "zip": "10001",
+   "lat": 40.74839,
+   "lon": -73.990367,
+   "phone": "9173593432",
+   "grade": "A",
+   "gradeDate": "2026-02-05",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it talks regularly with its farmers and serves antibiotic-free meat and local vegetables.",
+   "src": "https://www.friedmansrestaurant.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "40384340",
+   "name": "Friend of a Farmer",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Gramercy",
+   "addr": "77 Irving Place",
+   "zip": "10003",
+   "lat": 40.7369,
+   "lon": -73.986649,
+   "phone": "2124772188",
+   "grade": "A",
+   "gradeDate": "2026-04-08",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its menus follow the seasons and draw on local farms and producers.",
+   "src": "https://www.friendofafarmer.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50133266",
+   "name": "Friend of a Farmer",
+   "cuisine": "American",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "addr": "68 West 71 Street",
+   "zip": "10023",
+   "lat": 40.776393,
+   "lon": -73.978535,
+   "phone": "2124772188",
+   "grade": "A",
+   "gradeDate": "2025-06-23",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its menus follow the seasons and draw on local farms and producers.",
+   "src": "https://www.friendofafarmer.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50089687",
+   "name": "Golden Diner",
+   "cuisine": "Asian American diner",
+   "boro": "Manhattan",
+   "hood": "Two Bridges",
+   "addr": "123 Madison Street",
+   "zip": "10002",
+   "lat": 40.712335,
+   "lon": -73.994055,
+   "phone": "9095255515",
+   "grade": "A",
+   "gradeDate": "2025-02-27",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Alewife Farm"
+    },
+    {
+     "n": "Bodhitree Farm"
+    },
+    {
+     "n": "Campo Rosso"
+    },
+    {
+     "n": "Eckerton Hill Farm"
+    },
+    {
+     "n": "Happy Valley Meats"
+    },
+    {
+     "n": "Lani's Farm"
+    },
+    {
+     "n": "Lucky Dog Farm"
+    },
+    {
+     "n": "Mountain Sweet Berry Farm"
+    },
+    {
+     "n": "Willow Wisp Organic Farms"
+    },
+    {
+     "n": "Nixtamal Tortilleria"
+    },
+    {
+     "n": "Pain D'Avignon"
+    },
+    {
+     "n": "Parisi Bakery"
+    },
+    {
+     "n": "Fay Da Bakery"
+    },
+    {
+     "n": "The Pickle Guys"
+    },
+    {
+     "n": "K Kimchi"
+    },
+    {
+     "n": "Unity Coffee"
+    }
+   ],
+   "summary": "",
+   "src": "https://www.goldendinerny.com/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41664978",
+   "name": "Gramercy Tavern",
+   "cuisine": "New American",
+   "boro": "Manhattan",
+   "hood": "Gramercy",
+   "addr": "42 East 20 Street",
+   "zip": "10003",
+   "lat": 40.738844,
+   "lon": -73.989026,
+   "phone": "2124770777",
+   "grade": "A",
+   "gradeDate": "2026-02-18",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its seasonal menu follows what local farms, purveyors and the Greenmarket have available.",
+   "src": "https://www.gramercytavern.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50054848",
+   "name": "Hart's",
+   "cuisine": "Mediterranean",
+   "boro": "Brooklyn",
+   "hood": "Bed-Stuy",
+   "addr": "506 Franklin Avenue",
+   "zip": "11238",
+   "lat": 40.681393,
+   "lon": -73.955732,
+   "phone": "7186366228",
+   "grade": "A",
+   "gradeDate": "2026-06-25",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it uses ingredients from local farms and changes the dinner menu daily with the season.",
+   "src": "https://www.hartsbrooklyn.com/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "40998515",
+   "name": "Hearth",
+   "cuisine": "Italian",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "addr": "403 East 12 Street",
+   "zip": "10009",
+   "lat": 40.729914,
+   "lon": -73.983302,
+   "phone": "6466021300",
+   "grade": "A",
+   "gradeDate": "2026-02-26",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its chefs shop the Greenmarket every morning and buy from small farmers.",
+   "src": "https://www.restauranthearth.com/food-and-nutrition/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50176705",
+   "name": "Il Leone",
+   "cuisine": "Pizza",
+   "boro": "Brooklyn",
+   "hood": "Park Slope",
+   "addr": "158 7 Avenue",
+   "zip": "11215",
+   "lat": 40.672166,
+   "lon": -73.977191,
+   "phone": "9178815709",
+   "grade": "A",
+   "gradeDate": "2025-12-11",
+   "tier": "local",
+   "suppliers": [
+    {
+     "n": "She Wolf",
+     "what": "sourdough bread"
+    }
+   ],
+   "summary": "Says it buys from local purveyors, organic farms and Italian producers. Its menu names one local bakery.",
+   "src": "https://illeone.me/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50015854",
+   "name": "Kabawa",
+   "cuisine": "Caribbean",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "addr": "8 Extra Place",
+   "zip": "10003",
+   "lat": 40.724783,
+   "lon": -73.991532,
+   "phone": "6467908747",
+   "grade": "A",
+   "gradeDate": "2026-08-19",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it uses local produce, with specialty items bought directly from the Caribbean.",
+   "src": "https://www.momofuku.com/restaurants/kabawa",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41477087",
+   "name": "Le Gamin",
+   "cuisine": "French",
+   "boro": "Brooklyn",
+   "hood": "Greenpoint",
+   "addr": "108 Franklin Street",
+   "zip": "11222",
+   "lat": 40.728286,
+   "lon": -73.957321,
+   "phone": "7187707918",
+   "grade": "B",
+   "gradeDate": "2026-06-11",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its French comfort food uses seasonal, locally sourced ingredients.",
+   "src": "https://www.legamin.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41555577",
+   "name": "Lighthouse",
+   "cuisine": "Mediterranean",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "addr": "145 Borinquen Place",
+   "zip": "11211",
+   "lat": 40.710668,
+   "lon": -73.95405,
+   "phone": "3477897742",
+   "grade": "A",
+   "gradeDate": "2026-11-30",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it puts local, organic sourcing first and supports regenerative farming.",
+   "src": "https://www.lighthousebk.com/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50128120",
+   "name": "Lincoln Ristorante",
+   "cuisine": "Italian",
+   "boro": "Manhattan",
+   "hood": "Lincoln Square",
+   "addr": "142 West 65 Street",
+   "zip": "10023",
+   "lat": 40.773551,
+   "lon": -73.983475,
+   "phone": "2123596500",
+   "grade": "A",
+   "gradeDate": "2025-10-25",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it relies on local farmers and weekly trips to the Tucker Square Greenmarket, plus imports from Italy.",
+   "src": "https://www.lincolnristorante.com/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50118200",
+   "name": "Lore",
+   "cuisine": "Indian-inspired",
+   "boro": "Brooklyn",
+   "hood": "Park Slope",
+   "addr": "441 7 Avenue",
+   "zip": "11215",
+   "lat": 40.663181,
+   "lon": -73.984656,
+   "phone": "3473343130",
+   "grade": "B",
+   "gradeDate": "2024-05-16",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it partners with local farms for its seasonal dishes.",
+   "src": "https://www.lorebrooklyn.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "40854101",
+   "name": "Lorenzo's",
+   "cuisine": "Italian American",
+   "boro": "Staten Island",
+   "hood": "Bloomfield",
+   "addr": "1100 South Avenue",
+   "zip": "10314",
+   "lat": 40.612467,
+   "lon": -74.175436,
+   "phone": "7184772400",
+   "grade": "A",
+   "gradeDate": "2025-08-20",
+   "tier": "local",
+   "suppliers": [
+    {
+     "n": "Nicotra Grown Organic Rooftop Farm",
+     "what": "produce"
+    }
+   ],
+   "summary": "Says it serves produce from its owners' rooftop farm in season. No other suppliers are named.",
+   "src": "https://lorenzosdining.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50019166",
+   "name": "Maite",
+   "cuisine": "Colombian and European",
+   "boro": "Brooklyn",
+   "hood": "Bushwick",
+   "addr": "159 Central Avenue",
+   "zip": "11221",
+   "lat": 40.699036,
+   "lon": -73.926815,
+   "phone": "9177157543",
+   "grade": "A",
+   "gradeDate": "2026-11-14",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Calls itself farm to fork, and says the menu changes with what its farmers and the market have.",
+   "src": "http://www.maitebushwick.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50157491",
+   "name": "Manuela",
+   "cuisine": "New American",
+   "boro": "Manhattan",
+   "hood": "SoHo",
+   "addr": "130 Prince Street",
+   "zip": "10012",
+   "lat": 40.725458,
+   "lon": -74.000289,
+   "phone": "9172452770",
+   "grade": "A",
+   "gradeDate": "2025-04-16",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Halal Pastures Farm",
+     "what": "organic vegetables"
+    },
+    {
+     "n": "Lani's Farm",
+     "what": "produce"
+    },
+    {
+     "n": "Snowdance Farms",
+     "what": "poultry and meat"
+    },
+    {
+     "n": "Happy Valley Meat Co.",
+     "what": "meat"
+    },
+    {
+     "n": "Dock to Dish",
+     "what": "seafood"
+    },
+    {
+     "n": "Keepwell Vinegar",
+     "what": "vinegar and miso"
+    }
+   ],
+   "summary": "",
+   "src": "https://manuela-nyc.com/journal/our-suppliers/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50056274",
+   "name": "Marlow Bistro",
+   "cuisine": "Mediterranean",
+   "boro": "Manhattan",
+   "hood": "Morningside Heights",
+   "addr": "1018 Amsterdam Avenue",
+   "zip": "10025",
+   "lat": 40.802879,
+   "lon": -73.963937,
+   "phone": "2126629020",
+   "grade": "A",
+   "gradeDate": "2026-11-19",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it tries to support only local farms and businesses.",
+   "src": "https://www.marlowbistro.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50008761",
+   "name": "Meadowsweet",
+   "cuisine": "New American",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "addr": "149 Broadway",
+   "zip": "11211",
+   "lat": 40.710271,
+   "lon": -73.963299,
+   "phone": "7183840673",
+   "grade": "A",
+   "gradeDate": "2025-11-01",
+   "tier": "local",
+   "suppliers": [
+    {
+     "n": "Meadowsweet Farm",
+     "what": "vegetables"
+    }
+   ],
+   "summary": "Says the owners grow vegetables for the restaurant at their own farm upstate.",
+   "src": "http://www.meadowsweetnyc.com/about-us",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50093226",
+   "name": "Oda House",
+   "cuisine": "Georgian",
+   "boro": "Manhattan",
+   "hood": "Upper East Side",
+   "addr": "406 East 73 Street",
+   "zip": "10021",
+   "lat": 40.76829,
+   "lon": -73.955071,
+   "phone": "6469985152",
+   "grade": "B",
+   "gradeDate": "2025-04-10",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it serves organic meat and vegetables from local farms.",
+   "src": "https://odahouse.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50109750",
+   "name": "One White Street",
+   "cuisine": "New American",
+   "boro": "Manhattan",
+   "hood": "Tribeca",
+   "addr": "1 White Street",
+   "zip": "10013",
+   "lat": 40.719365,
+   "lon": -74.005999,
+   "phone": "7133915435",
+   "grade": "A",
+   "gradeDate": "2024-10-24",
+   "tier": "local",
+   "suppliers": [
+    {
+     "n": "Rigor Hill Farm",
+     "what": "produce"
+    }
+   ],
+   "summary": "Says much of the menu comes from its farm in Columbia County, NY. No other suppliers are named.",
+   "src": "https://onewhitestreetnyc.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50055359",
+   "name": "Ops",
+   "cuisine": "Pizza",
+   "boro": "Brooklyn",
+   "hood": "Bushwick",
+   "addr": "346 Himrod Street",
+   "zip": "11237",
+   "lat": 40.702507,
+   "lon": -73.917467,
+   "phone": "9176643342",
+   "grade": "A",
+   "gradeDate": "2026-06-17",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Caputo Brothers Creamery",
+     "what": "mozzarella, ricotta"
+    },
+    {
+     "n": "Narragansett Creamery",
+     "what": "crescenza"
+    },
+    {
+     "n": "Salumeria Biellese",
+     "what": "pepperoni"
+    },
+    {
+     "n": "La Salumina",
+     "what": "sausage, salami"
+    },
+    {
+     "n": "Tempesta Artisan Salumi",
+     "what": "mortadella, salami"
+    },
+    {
+     "n": "Smoking Goose",
+     "what": "guanciale, salami"
+    },
+    {
+     "n": "HOG Farm",
+     "what": "vegetables"
+    },
+    {
+     "n": "Lancaster Farm Fresh",
+     "what": "vegetables"
+    },
+    {
+     "n": "Farmer Ground",
+     "what": "flour"
+    }
+   ],
+   "summary": "",
+   "src": "https://www.opsbk.com/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50169687",
+   "name": "Ops",
+   "cuisine": "Pizza",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "addr": "176 2 Avenue",
+   "zip": "10003",
+   "lat": 40.730521,
+   "lon": -73.986257,
+   "phone": "9176643342",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Caputo Brothers Creamery",
+     "what": "mozzarella, ricotta"
+    },
+    {
+     "n": "Narragansett Creamery",
+     "what": "crescenza"
+    },
+    {
+     "n": "Salumeria Biellese",
+     "what": "pepperoni"
+    },
+    {
+     "n": "La Salumina",
+     "what": "sausage, salami"
+    },
+    {
+     "n": "Tempesta Artisan Salumi",
+     "what": "mortadella, salami"
+    },
+    {
+     "n": "Smoking Goose",
+     "what": "guanciale, salami"
+    },
+    {
+     "n": "HOG Farm",
+     "what": "vegetables"
+    },
+    {
+     "n": "Lancaster Farm Fresh",
+     "what": "vegetables"
+    },
+    {
+     "n": "Farmer Ground",
+     "what": "flour"
+    }
+   ],
+   "summary": "",
+   "src": "https://www.opsbk.com/about",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50105125",
+   "name": "Peasant",
+   "cuisine": "Italian",
+   "boro": "Manhattan",
+   "hood": "Nolita",
+   "addr": "194 Elizabeth Street",
+   "zip": "10012",
+   "lat": 40.721786,
+   "lon": -73.994502,
+   "phone": "2129659511",
+   "grade": "A",
+   "gradeDate": "2026-10-06",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its chef works with local farms and purveyors for vegetables, meat and seafood.",
+   "src": "https://www.peasantnyc.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50142737",
+   "name": "Poppy's",
+   "cuisine": "Cafe",
+   "boro": "Brooklyn",
+   "hood": "Cobble Hill",
+   "addr": "243 Degraw Street",
+   "zip": "11231",
+   "lat": 40.684223,
+   "lon": -73.996946,
+   "phone": "6464592716",
+   "grade": "A",
+   "gradeDate": "2026-09-09",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it has always supported local farmers and makers.",
+   "src": "https://www.poppysbrooklyn.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50143002",
+   "name": "Poppy's",
+   "cuisine": "Cafe",
+   "boro": "Brooklyn",
+   "hood": "Brooklyn Heights",
+   "addr": "48 Henry Street",
+   "zip": "11201",
+   "lat": 40.699534,
+   "lon": -73.992015,
+   "phone": "6464592716",
+   "grade": "A",
+   "gradeDate": "2026-07-20",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it has always supported local farmers and makers.",
+   "src": "https://www.poppysbrooklyn.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41576935",
+   "name": "RedFarm",
+   "cuisine": "Chinese",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "addr": "529 Hudson Street",
+   "zip": "10014",
+   "lat": 40.734192,
+   "lon": -74.006232,
+   "phone": "2127929700",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Describes its cooking as Greenmarket-minded and farm to table.",
+   "src": "https://www.redfarmnyc.com/ourstory/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50001734",
+   "name": "RedFarm",
+   "cuisine": "Chinese",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "addr": "2170 Broadway",
+   "zip": "10024",
+   "lat": 40.78213,
+   "lon": -73.98092,
+   "phone": "2127249700",
+   "grade": "A",
+   "gradeDate": "2026-08-13",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Describes its cooking as Greenmarket-minded and farm to table.",
+   "src": "https://www.redfarmnyc.com/ourstory/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50129928",
+   "name": "Rigor Hill Market",
+   "cuisine": "Market and cafe",
+   "boro": "Manhattan",
+   "hood": "Tribeca",
+   "addr": "227 West Broadway",
+   "zip": "10013",
+   "lat": 40.71934,
+   "lon": -74.006205,
+   "phone": "6463987679",
+   "grade": "A",
+   "gradeDate": "2026-03-17",
+   "tier": "local",
+   "suppliers": [
+    {
+     "n": "Rigor Hill Farm",
+     "what": "produce"
+    }
+   ],
+   "summary": "Says its food uses produce from its own farm upstate and others around the Hudson Valley.",
+   "src": "https://rigorhillmarket.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41225718",
+   "name": "Roman's",
+   "cuisine": "Italian",
+   "boro": "Brooklyn",
+   "hood": "Fort Greene",
+   "addr": "243 Dekalb Avenue",
+   "zip": "11205",
+   "lat": 40.689484,
+   "lon": -73.969498,
+   "phone": "7186225300",
+   "grade": "A",
+   "gradeDate": "2025-12-10",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its menu is built on relationships with area farmers, artisans and small importers.",
+   "src": "https://www.romansnyc.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41668282",
+   "name": "Rosemary's",
+   "cuisine": "Italian",
+   "boro": "Manhattan",
+   "hood": "West Village",
+   "addr": "18 Greenwich Avenue",
+   "zip": "10011",
+   "lat": 40.734885,
+   "lon": -73.999713,
+   "phone": "2126471818",
+   "grade": "B",
+   "gradeDate": "2025-07-17",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Brooklyn Grange"
+    },
+    {
+     "n": "Halal Pastures Farm"
+    },
+    {
+     "n": "Lani's Farm"
+    },
+    {
+     "n": "Eckerton Hill Farm"
+    },
+    {
+     "n": "McEnroe Organic Farm"
+    }
+   ],
+   "summary": "Also grows some of its own produce in a rooftop garden.",
+   "src": "https://www.rosemarysnyc.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50109947",
+   "name": "Rosemary's",
+   "cuisine": "Italian",
+   "boro": "Manhattan",
+   "hood": "Gramercy",
+   "addr": "350 1 Avenue",
+   "zip": "10010",
+   "lat": 40.735123,
+   "lon": -73.979649,
+   "phone": "6468685335",
+   "grade": "A",
+   "gradeDate": "2025-09-25",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Brooklyn Grange"
+    },
+    {
+     "n": "Halal Pastures Farm"
+    },
+    {
+     "n": "Lani's Farm"
+    },
+    {
+     "n": "Eckerton Hill Farm"
+    },
+    {
+     "n": "McEnroe Organic Farm"
+    }
+   ],
+   "summary": "Also grows some of its own produce in a rooftop garden.",
+   "src": "https://www.rosemarysnyc.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50142687",
+   "name": "Rosemary's",
+   "cuisine": "Italian",
+   "boro": "Manhattan",
+   "hood": "Midtown East",
+   "addr": "825 3 Avenue",
+   "zip": "10022",
+   "lat": 40.755726,
+   "lon": -73.970171,
+   "phone": "9179123693",
+   "grade": "A",
+   "gradeDate": "2026-04-21",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Brooklyn Grange"
+    },
+    {
+     "n": "Halal Pastures Farm"
+    },
+    {
+     "n": "Lani's Farm"
+    },
+    {
+     "n": "Eckerton Hill Farm"
+    },
+    {
+     "n": "McEnroe Organic Farm"
+    }
+   ],
+   "summary": "Also grows some of its own produce in a rooftop garden.",
+   "src": "https://www.rosemarysnyc.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41583046",
+   "name": "Rucola",
+   "cuisine": "Italian",
+   "boro": "Brooklyn",
+   "hood": "Boerum Hill",
+   "addr": "190 Dean Street",
+   "zip": "11217",
+   "lat": 40.685773,
+   "lon": -73.986021,
+   "phone": "7185763209",
+   "grade": "A",
+   "gradeDate": "2026-11-16",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Describes itself as farm to table, using ingredients from in and around New York.",
+   "src": "https://rucolabrooklyn.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50135554",
+   "name": "Sungold",
+   "cuisine": "Italian",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "addr": "96 Wythe Avenue",
+   "zip": "11249",
+   "lat": 40.721482,
+   "lon": -73.958332,
+   "phone": "7183628100",
+   "grade": "A",
+   "gradeDate": "2025-01-15",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it buys local vegetables and meat, including from the Union Square Greenmarket.",
+   "src": "https://www.sungoldbk.com/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "x-the-meat-hook-11211",
+   "name": "The Meat Hook",
+   "cuisine": "Butcher shop",
+   "boro": "Brooklyn",
+   "hood": "Williamsburg",
+   "addr": "397 Graham Avenue",
+   "zip": "11211",
+   "lat": 40.716765,
+   "lon": -73.944957,
+   "phone": "",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Kinderhook Farm"
+    },
+    {
+     "n": "Gibson Family Farm"
+    },
+    {
+     "n": "Hardwick Beef"
+    },
+    {
+     "n": "Snowdance",
+     "what": "poultry"
+    },
+    {
+     "n": "Saxelby Cheesemongers",
+     "what": "cheese"
+    }
+   ],
+   "summary": "Whole-animal butcher shop with prepared foods. Also sells some national grocery brands.",
+   "src": "https://www.themeathook.com/sourcing",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "x-the-meat-hook-11231",
+   "name": "The Meat Hook",
+   "cuisine": "Butcher shop",
+   "boro": "Brooklyn",
+   "hood": "Carroll Gardens",
+   "addr": "301 Sackett Street",
+   "zip": "11231",
+   "lat": 40.683076,
+   "lon": -73.99521,
+   "phone": "",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Kinderhook Farm"
+    },
+    {
+     "n": "Gibson Family Farm"
+    },
+    {
+     "n": "Hardwick Beef"
+    },
+    {
+     "n": "Snowdance",
+     "what": "poultry"
+    },
+    {
+     "n": "Saxelby Cheesemongers",
+     "what": "cheese"
+    }
+   ],
+   "summary": "Whole-animal butcher shop with prepared foods. Also sells some national grocery brands.",
+   "src": "https://www.themeathook.com/sourcing",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41605054",
+   "name": "Tompkins Square Bagels",
+   "cuisine": "Bagels",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "addr": "165 Avenue A",
+   "zip": "10009",
+   "lat": 40.728073,
+   "lon": -73.982068,
+   "phone": "6463516520",
+   "grade": "A",
+   "gradeDate": "2025-11-24",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Acme",
+     "what": "smoked fish"
+    },
+    {
+     "n": "Samaki, Inc."
+    },
+    {
+     "n": "Romeo Meat Corp"
+    },
+    {
+     "n": "A. Oliveri & Sons"
+    },
+    {
+     "n": "Beth's Farm Kitchen"
+    },
+    {
+     "n": "Melita's Bakery"
+    },
+    {
+     "n": "Rick's Picks"
+    },
+    {
+     "n": "Dallis Bros"
+    },
+    {
+     "n": "Harney & Sons",
+     "what": "tea"
+    },
+    {
+     "n": "Pure Green"
+    }
+   ],
+   "summary": "",
+   "src": "https://www.tompkinssquarebagels.com/purveyors/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50056678",
+   "name": "Tompkins Square Bagels",
+   "cuisine": "Bagels",
+   "boro": "Manhattan",
+   "hood": "East Village",
+   "addr": "184 2 Avenue",
+   "zip": "10003",
+   "lat": 40.730744,
+   "lon": -73.986094,
+   "phone": "7188109857",
+   "grade": "A",
+   "gradeDate": "2026-06-30",
+   "tier": "named",
+   "suppliers": [
+    {
+     "n": "Acme",
+     "what": "smoked fish"
+    },
+    {
+     "n": "Samaki, Inc."
+    },
+    {
+     "n": "Romeo Meat Corp"
+    },
+    {
+     "n": "A. Oliveri & Sons"
+    },
+    {
+     "n": "Beth's Farm Kitchen"
+    },
+    {
+     "n": "Melita's Bakery"
+    },
+    {
+     "n": "Rick's Picks"
+    },
+    {
+     "n": "Dallis Bros"
+    },
+    {
+     "n": "Harney & Sons",
+     "what": "tea"
+    },
+    {
+     "n": "Pure Green"
+    }
+   ],
+   "summary": "",
+   "src": "https://www.tompkinssquarebagels.com/purveyors/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "41351354",
+   "name": "Txikito",
+   "cuisine": "Basque",
+   "boro": "Manhattan",
+   "hood": "Chelsea",
+   "addr": "240 9 Avenue",
+   "zip": "10001",
+   "lat": 40.747446,
+   "lon": -74.000614,
+   "phone": "2122424730",
+   "grade": "A",
+   "gradeDate": "2026-07-07",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its seasonal specials use local Greenmarket produce.",
+   "src": "https://www.txikitonyc.com/our-story",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50056945",
+   "name": "Union Square Cafe",
+   "cuisine": "New American",
+   "boro": "Manhattan",
+   "hood": "Gramercy",
+   "addr": "101 East 19 Street",
+   "zip": "10003",
+   "lat": 40.737672,
+   "lon": -73.988027,
+   "phone": "2122434020",
+   "grade": "A",
+   "gradeDate": "2025-05-29",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says its menu is inspired by the Union Square Greenmarket and local ingredients.",
+   "src": "https://www.unionsquarecafe.com/about/",
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "50163886",
+   "name": "Verdello",
+   "cuisine": "Italian",
+   "boro": "Manhattan",
+   "hood": "Upper West Side",
+   "addr": "994 Columbus Avenue",
+   "zip": "10025",
+   "lat": 40.801075,
+   "lon": -73.961536,
+   "phone": "2126652970",
+   "grade": "",
+   "gradeDate": "",
+   "tier": "local",
+   "suppliers": [],
+   "summary": "Says it uses local farms, coastal fisheries and imports from Italy.",
+   "src": "https://verdello.nyc/about/",
+   "checked": "2026-12-28"
+  }
+ ]
+}
